@@ -1,6 +1,6 @@
 # Release Instructions
 
 ```
-python setup.py publish
-mkdocs gh-pages
+./setup.py publish
+mkdocs gh-deploy
 ```
