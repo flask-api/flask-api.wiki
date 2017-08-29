@@ -8,11 +8,14 @@
 
 4. Commit as "Bump version to \<m.n.p\>"
 
-5. After CI passes:
+5. Create PR into `master`
+
+6. After CI passes:
 
     ```
     make upload
     pipenv run mkdocs gh-deploy
     ```
-6. Merge the PR
-7. Add the release to GitHub releases
+7. Merge the PR
+8. Add the release to GitHub releases @ `master`
+9. Merge `master` into `develop`
