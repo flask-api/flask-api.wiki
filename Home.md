@@ -11,8 +11,8 @@
 5. After CI passes:
 
     ```
-    ./setup.py publish
-    mkdocs gh-deploy
+    make upload
+    pipenv run mkdocs gh-deploy
     ```
 6. Merge the PR
 7. Add the release to GitHub releases
